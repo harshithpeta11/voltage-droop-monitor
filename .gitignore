@@ -1,0 +1,8 @@
+build/
+vivado/
+*.vcd
+*.jou
+*.log
+.Xil/
+__pycache__/
+route.guide
