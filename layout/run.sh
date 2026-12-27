@@ -1,6 +1,6 @@
 #!/bin/sh
 # Synthesis, placement and routing with SKY130 cells. From the repository root:
-#   ORFS=<clone of OpenROAD-flow-scripts> layout/run.sh
+#   ORFS=<clone of OpenROAD-flow-scripts> sh layout/run.sh
 # Needs yosys and openroad. Tested with an older OpenROAD (commit f12e2f47).
 set -e
 export PLATFORM="$ORFS/flow/platforms/sky130hd"
